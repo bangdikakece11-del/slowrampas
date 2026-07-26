@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>TUAN SNOWE PANEL | Dashboard</title>
+
+<link rel="icon" href="assets/favicon.ico">
+
+<link rel="stylesheet" href="css/style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<!-- Background -->
+
+<div class="background"></div>
+
+<div class="background-overlay"></div>
+
+<!-- Navbar -->
+
+<header class="navbar">
+
+<div class="navbar-left">
+
+<img
+id="siteLogo"
+src="assets/logo.png"
+class="logo"
+alt="Logo">
+
+<div>
+
+<h1 id="brandName">
+
+TUAN SNOWE PANEL
+
+</h1>
+
+<p id="panelSubtitle">
+
+Administration Panel
+
+</p>
+
+</div>
+
+</div>
+
+<div class="navbar-right">
+
+<span class="status">
+
+🟢 ONLINE
+
+</span>
+
+<span id="userRole">
+
+Administrator
+
+</span>
+
+<button id="logoutBtn">
+
+Logout
+
+</button>
+
+</div>
+
+</header>
+
+<!-- Dashboard -->
+
+<div class="dashboard">
+
+<!-- Statistik -->
+
+<section class="stats-grid">
+
+<div class="card">
+
+<h3>Total Nomor</h3>
+
+<h1 id="totalNumbers">
+
+0
+
+</h1>
+
+</div>
+
+<div class="card">
+
+<h3>Nomor Aktif</h3>
+
+<h1 id="activeNumbers">
+
+0
+
+</h1>
+
+</div>
+
+<div class="card">
+
+<h3>Blacklist</h3>
+
+<h1 id="blockedNumbers">
+
+0
+
+</h1>
+
+</div>
+
+<div class="card">
+
+<h3>Hari Ini</h3>
+
+<h1 id="todayNumbers">
+
+0
+
+</h1>
+
+</div>
+
+</section>
+
+<!-- Tambah Nomor -->
+
+<section class="glass-card">
+
+<h2>
+
+Tambah Nomor WhatsApp
+
+</h2>
+
+<div class="input-row">
+
+<input
+type="text"
+id="numberInput"
+placeholder="628xxxxxxxxxx">
+
+<button
+id="addNumberBtn">
+
+Tambah
+
+</button>
+
+</div>
+
+</section>
+
+<!-- Cari Nomor -->
+
+<section class="glass-card">
+
+    <div class="section-header">
+
+        <div class="section-title">
+
+            <span class="icon">🔎</span>
+
+            <h2>Cari Nomor</h2>
+
+        </div>
+
+    </div>
+
+    <div class="search-box">
+
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Cari nomor WhatsApp...">
+
+    </div>
+
+</section>
+
+<!-- Daftar Nomor -->
+
+<section class="glass-card">
+
+    <div class="section-header">
+
+        <div class="section-title">
+
+            <span class="icon">📋</span>
+
+            <h2>Daftar Nomor</h2>
+
+        </div>
+
+        <button
+            id="refreshBtn"
+            class="refresh-btn">
+
+            🔄 Refresh
+
+        </button>
+
+    </div>
+
+    <div
+        id="numbersContainer"
+        class="numbers-container">
+
+        <!-- Card Nomor -->
+
+        <div class="number-card">
+
+            <div class="number-left">
+
+                <div class="wa-icon">
+
+                    🟢
+
+                </div>
+
+                <div>
+
+                    <h3>
+
+                        6281234567890
+
+                    </h3>
+
+                    <small>
+
+                        Ditambahkan :
+                        25 Jul 2026 22:40
+
+                    </small>
+
+                </div>
+
+            </div>
+
+            <div class="number-right">
+
+                <span class="badge badge-active">
+
+                    AKTIF
+
+                </span>
+
+                <button
+                    class="action-btn copy">
+
+                    📋
+
+                </button>
+
+                <button
+                    class="action-btn edit">
+
+                    ✏️
+
+                </button>
+
+                <button
+                    class="action-btn block">
+
+                    🚫
+
+                </button>
+
+                <button
+                    class="action-btn delete">
+
+                    🗑
+
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- Dashboard.js akan mengisi daftar nomor secara otomatis -->
+
+    </div>
+
+</section>
+
+</main>
+
+<!-- Bottom Navigation -->
+
+<nav class="bottom-nav">
+
+    <button
+        class="nav-item active">
+
+        🏠
+
+        <span>
+
+            Dashboard
+
+        </span>
+
+    </button>
+
+    <button
+        class="nav-item">
+
+        ➕
+
+        <span>
+
+            Tambah
+
+        </span>
+
+    </button>
+
+    <button
+        class="nav-item">
+
+        📈
+
+        <span>
+
+            Aktivitas
+
+        </span>
+
+    </button>
+
+    <button
+        class="nav-item"
+        onclick="location.href='settings.html'">
+
+        ⚙️
+
+        <span>
+
+            Pengaturan
+
+        </span>
+
+    </button>
+
+</nav>
+
+<!-- Toast -->
+
+<div
+    id="toast"
+    class="toast">
+
+    <span
+        id="toastMessage">
+
+        Berhasil
+
+    </span>
+
+</div>
+
+<!-- Loading -->
+
+<div
+    id="loadingScreen"
+    class="loading-screen">
+
+    <div class="loader"></div>
+
+    <p>
+
+        Memuat Dashboard...
+
+    </p>
+
+</div>
+
+<script src="js/dashboard.js"></script>
+
+</body>
+
+</html>

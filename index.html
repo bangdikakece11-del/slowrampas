@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TUAN SNOWE PANEL</title>
+
+    <meta name="description" content="TUAN SNOWE Administration Panel">
+
+    <meta name="theme-color" content="#2563eb">
+
+    <link rel="icon" href="assets/favicon.ico">
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<!-- Background -->
+
+<div id="backgroundImage" class="background"></div>
+
+<div class="background-overlay"></div>
+
+<!-- Login -->
+
+<div class="login-wrapper">
+
+    <div class="login-card">
+
+        <!-- Logo -->
+
+        <div class="logo-box">
+
+            <img
+
+                id="logo"
+
+                src="assets/logo.png"
+
+                alt="Logo"
+
+                class="logo">
+
+            <h1 id="brandName">
+
+                TUAN SNOWE PANEL
+
+            </h1>
+
+            <p id="panelSubtitle">
+
+                Administration Panel
+
+            </p>
+
+            <div class="status">
+
+                <span class="online-dot"></span>
+
+                <span id="statusText">
+
+                    ONLINE
+
+                </span>
+
+            </div>
+
+        </div>
+
+        <!-- Login Form -->
+
+        <form id="loginForm">
+
+            <div class="input-box">
+
+                <label>
+
+                    Password
+
+                </label>
+
+                <div class="password-wrapper">
+
+                    <input
+
+                        id="password"
+
+                        type="password"
+
+                        placeholder="Masukkan Password"
+
+                        autocomplete="off"
+
+                        required>
+
+                    <button
+
+                        type="button"
+
+                        id="togglePassword"
+
+                        class="eye-btn">
+
+                        👁
+
+                    </button>
+
+                </div>
+
+            </div>
+
+            <button
+
+                id="loginButton"
+
+                class="login-button"
+
+                type="submit">
+
+                LOGIN PANEL
+
+            </button>
+
+        </form>
+
+        <div class="quick-links">
+
+            <a
+
+                id="buyLink"
+
+                href="#"
+
+                target="_blank">
+
+                WhatsApp
+
+            </a>
+
+            <a
+
+                id="channelLink"
+
+                href="#"
+
+                target="_blank">
+
+                Channel
+
+            </a>
+
+        </div>
+
+        <div class="footer-text">
+
+            © 2026 TUAN SNOWE PANEL
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- Loading -->
+
+<div id="loadingScreen" class="loading-screen">
+
+    <div class="loader"></div>
+
+    <p>
+
+        Memuat...
+
+    </p>
+
+</div>
+
+<!-- Toast Notification -->
+
+<div id="toast" class="toast">
+
+    <div class="toast-icon">
+        ✔
+    </div>
+
+    <div class="toast-content">
+
+        <h4 id="toastTitle">
+
+            Berhasil
+
+        </h4>
+
+        <p id="toastMessage">
+
+            Login berhasil.
+
+        </p>
+
+    </div>
+
+</div>
+
+<!-- Audio -->
+
+<audio
+    id="backgroundMusic"
+    autoplay
+    loop>
+
+    <source
+        src="assets/audio/background.mp3"
+        type="audio/mpeg">
+
+</audio>
+
+<!-- Script -->
+
+<script src="js/login.js"></script>
+
+</body>
+
+</html>

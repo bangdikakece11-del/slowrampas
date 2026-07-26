@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>TUAN SNOWE PANEL | Settings</title>
+
+<link rel="icon" href="assets/favicon.ico">
+
+<link rel="stylesheet" href="css/style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<!-- Background -->
+
+<div class="background"></div>
+
+<div class="background-overlay"></div>
+
+<!-- Navbar -->
+
+<header class="navbar">
+
+<div class="navbar-left">
+
+<img
+
+src="assets/logo.png"
+
+id="siteLogo"
+
+class="logo"
+
+alt="Logo">
+
+<div>
+
+<h1 id="brandName">
+
+TUAN SNOWE PANEL
+
+</h1>
+
+<p id="panelSubtitle">
+
+Administration Panel
+
+</p>
+
+</div>
+
+</div>
+
+<div class="navbar-right">
+
+<span class="status">
+
+🟢 ONLINE
+
+</span>
+
+<button
+
+onclick="location.href='dashboard.html'">
+
+Dashboard
+
+</button>
+
+</div>
+
+</header>
+
+<main class="dashboard">
+
+<section class="glass-card">
+
+<h2>
+
+⚙️ Pengaturan Website
+
+</h2>
+
+<div class="setting-group">
+
+<label>
+
+Nama Panel
+
+</label>
+
+<input
+
+type="text"
+
+id="panelName"
+
+placeholder="TUAN SNOWE PANEL">
+
+</div>
+
+<div class="setting-group">
+
+<label>
+
+Subtitle
+
+</label>
+
+<input
+
+type="text"
+
+id="panelSubtitleInput"
+
+placeholder="Administration Panel">
+
+</div>
+
+<div class="setting-group">
+
+<label>
+
+Logo Website
+
+</label>
+
+<input
+
+type="file"
+
+id="logoUpload"
+
+accept="image/*">
+
+</div>
+
+<div class="setting-group">
+
+<label>
+
+Background Website
+
+</label>
+
+<input
+
+type="file"
+
+id="backgroundUpload"
+
+accept="image/*">
+
+</div>
+
+<div class="setting-group">
+
+<label>
+
+Background Music
+
+</label>
+
+<input
+
+type="file"
+
+id="musicUpload"
+
+accept=".mp3,audio/*">
+
+</div>
+
+<div class="setting-group">
+
+<label>
+
+Primary Color
+
+</label>
+
+<input
+
+type="color"
+
+id="primaryColor"
+
+value="#2563eb">
+
+</div>
+
+<div class="setting-group">
+
+<label>
+
+Link WhatsApp
+
+</label>
+
+<input
+
+type="url"
+
+id="buyLink"
+
+placeholder="https://wa.me/6011xxxxxxxx">
+
+</div>
+
+<div class="setting-group">
+
+<label>
+
+Link WhatsApp Channel
+
+</label>
+
+<input
+
+type="url"
+
+id="channelLink"
+
+placeholder="https://whatsapp.com/channel/...">
+
+</div>
+
+<div class="setting-group">
+
+<label>
+
+Status Website
+
+</label>
+
+<select id="websiteStatus">
+
+<option value="ONLINE">
+
+🟢 ONLINE
+
+</option>
+
+<option value="OFFLINE">
+
+🔴 OFFLINE
+
+</option>
+
+<option value="MAINTENANCE">
+
+🟡 MAINTENANCE
+
+</option>
+
+</select>
+
+</div>
+
+<div class="setting-group">
+
+<label>
+
+Hak Akses Operator
+
+</label>
+
+<div class="checkbox-group">
+
+<label>
+
+<input
+type="checkbox"
+id="allowAdd"
+checked>
+
+Tambah Nomor
+
+</label>
+
+<label>
+
+<input
+type="checkbox"
+id="allowDelete">
+
+Hapus Nomor
+
+</label>
+
+<label>
+
+<input
+type="checkbox"
+id="allowBlock">
+
+Blokir Nomor
+
+</label>
+
+<label>
+
+<input
+type="checkbox"
+id="allowEdit">
+
+Edit Nomor
+
+</label>
+
+</div>
+
+</div>
+
+<div class="setting-group">
+
+<button
+
+id="saveSettingsBtn"
+
+class="save-btn">
+
+💾 Simpan Pengaturan
+
+</button>
+
+</div>
+
+</section>
+
+</main>
+
+<!-- Toast -->
+
+<div
+
+id="toast"
+
+class="toast">
+
+<span
+
+id="toastMessage">
+
+Pengaturan berhasil disimpan.
+
+</span>
+
+</div>
+
+<!-- Loading -->
+
+<div
+
+id="loadingScreen"
+
+class="loading-screen">
+
+<div class="loader"></div>
+
+<p>
+
+Menyimpan Pengaturan...
+
+</p>
+
+</div>
+
+<script src="js/settings.js"></script>
+
+</body>
+
+</html>

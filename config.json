@@ -1,0 +1,49 @@
+{
+  "panel": {
+    "name": "TUAN SNOWE PANEL",
+    "title": "TUAN SNOWE PANEL",
+    "subtitle": "SlowRampas",
+    "status": "ONLINE",
+
+    "logo": "https://x.xcute.workers.dev/f/images/f81d991a67d6.jpg",
+    "background": "https://u.pone.rs/dxbbfmjf.jpg",
+
+    "primaryColor": "#2563eb",
+
+    "music": "https://files.catbox.moe/3enjjy.mp3",
+
+    "whatsapp": "https://wa.me/60182035439",
+
+    "channel": "https://whatsapp.com/channel/0029Vb890uOGk1Fq2TGrIw0s"
+  },
+
+  "dashboard": {
+    "autoRefresh": 5000,
+    "showStatistics": true,
+    "showActivity": true,
+    "allowSearch": true,
+    "allowCopy": true,
+    "allowEdit": true,
+    "allowDelete": true,
+    "allowBlock": true
+  },
+
+  "operator": {
+    "canAdd": true,
+    "canEdit": false,
+    "canDelete": false,
+    "canBlock": false
+  },
+
+  "website": {
+    "darkMode": true,
+    "glassEffect": true,
+    "animation": true,
+    "responsive": true
+  },
+
+  "security": {
+    "sessionTimeout": 86400000,
+    "rememberLogin": true
+  }
+}
